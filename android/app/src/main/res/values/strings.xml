@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PedidosYa</string>
+    <string name="title_activity_main">PedidosYa</string>
+    <string name="package_name">com.reapedidos.app</string>
+    <string name="custom_url_scheme">com.reapedidos.app</string>
+</resources>
